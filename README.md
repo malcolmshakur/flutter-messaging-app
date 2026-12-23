@@ -2,8 +2,6 @@
 
 A group chat app built with Flutter and Firebase. Users register or log in with an email and password, then send and receive messages in a shared chat that updates in real time.
 
-> Course project: I built this while working through The App Brewery's Flutter course, starting from their Flash Chat starter project. The logo and base project files come from the course.
-
 ## Features
 
 - Email and password registration and login with Firebase Authentication
@@ -46,3 +44,7 @@ flutter run
 - The loading spinner stays on screen after a failed login
 - Show login and registration errors to the user instead of only printing them
 - Add automated tests
+
+## Credits
+
+Built on the Flash Chat starter files (logo and base project setup) from [The App Brewery](https://www.appbrewery.com).
